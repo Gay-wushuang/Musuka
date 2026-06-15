@@ -4,6 +4,7 @@
 
 ## 更新索引
 
+- [2026-06-16：MSVC 运行库部署兼容性](2026-06-16-msvc-runtime-deployment.md)
 - [2026-06-14：Settings 中英日多语言切换](2026-06-14-settings-localization.md)
 - [2026-06-14：桌面模式分类与静态壁纸兼容模式](2026-06-14-desktop-mode-categories.md)
 - [2026-06-13：当前开发版本更新总结](2026-06-13-current-development-summary.md)
